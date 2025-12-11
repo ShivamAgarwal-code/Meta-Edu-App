@@ -1,1 +1,1 @@
-# Tech-A-Thon
+# Meta-Edu-App
